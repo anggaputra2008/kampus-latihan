@@ -1,0 +1,21 @@
+﻿# Hasil build / binary Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# File lingkungan & kredensial lokal
+.env
+.env.*
+!.env.example
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
